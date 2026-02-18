@@ -389,6 +389,18 @@ body {
     padding: 36px;
 }
 
+.contact-form-placeholder {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.contact-form-placeholder p {
+    font-size: 16px;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+    line-height: 1.6;
+}
+
 .contact-form .form-group {
     margin-bottom: 20px;
 }
